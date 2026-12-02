@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="tr" data-lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kovraq — Akıllı QR Kod Stüdyosu (iOS)</title>
+  <meta name="description" content="Kovraq: %100 cihaz içi, sunucusuz iOS akıllı QR kod stüdyosu. Wi-Fi, IBAN, vCard, WhatsApp, 4K PNG ve gerçek matematiksel SVG çıktı." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="grid-backdrop">
+  <div class="nav-wrap">
+    <nav class="nav-pill" aria-label="Primary Navigation">
+      <a class="brand-mark" href="index.html">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="13" height="13" viewBox="0 0 16 16" fill="none">
+            <rect x="1.5" y="1.5" width="5" height="5" rx="1" stroke="currentColor" stroke-width="1.6"/>
+            <rect x="9.5" y="1.5" width="5" height="5" rx="1" stroke="currentColor" stroke-width="1.6"/>
+            <rect x="1.5" y="9.5" width="5" height="5" rx="1" stroke="currentColor" stroke-width="1.6"/>
+            <rect x="9.5" y="9.5" width="2" height="2" fill="currentColor"/>
+            <rect x="12.5" y="12.5" width="2" height="2" fill="currentColor"/>
+            <rect x="12.5" y="9.5" width="2" height="2" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brand-name-text">Kovraq</span>
+      </a>
+      <div class="nav-links">
+        <a class="nav-link active" href="index.html">
+          <span data-i18n-lang="tr">Stüdyo</span>
+          <span data-i18n-lang="en">Studio</span>
+        </a>
+        <a class="nav-link" href="kvkk.html">KVKK</a>
+        <a class="nav-link" href="privacy.html">
+          <span data-i18n-lang="tr">Gizlilik</span>
+          <span data-i18n-lang="en">Privacy</span>
+        </a>
+        <a class="nav-link" href="terms.html">
+          <span data-i18n-lang="tr">Koşullar</span>
+          <span data-i18n-lang="en">Terms</span>
+        </a>
+        <a class="nav-link" href="support.html">
+          <span data-i18n-lang="tr">Destek</span>
+          <span data-i18n-lang="en">Support</span>
+        </a>
+      </div>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button class="lang-btn active" type="button" data-set-lang="tr">TR</button>
+        <button class="lang-btn" type="button" data-set-lang="en">EN</button>
+      </div>
+    </nav>
+  </div>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-grid">
+        <div>
+          <div class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            <span data-i18n-lang="tr">%100 Cihaz İçi · Sunucusuz · iOS 17+</span>
+            <span data-i18n-lang="en">100% On-Device · Serverless · iOS 17+</span>
+          </div>
+
+          <h1 data-i18n-lang="tr">Hassas veriniz için mimari düzeyde QR stüdyosu.</h1>
+          <h1 data-i18n-lang="en">Architectural QR craft that never leaves your iPhone.</h1>
+
+          <p class="hero-lead" data-i18n-lang="tr">
+            Kovraq; Wi-Fi şifreleri, Mod-97 doğrulamalı IBAN ödemeleri, dijital kartvizit (vCard) ve WhatsApp bağlantıları için logolu, çerçeveli 4K PNG ve gerçek matematiksel SVG üreten tamamen çevrimdışı iOS stüdyosudur.
+          </p>
+          <p class="hero-lead" data-i18n-lang="en">
+            Kovraq crafts print-grade 4K PNG and true mathematical vector SVG QR codes for Wi-Fi networks, Mod-97 verified IBAN transfers, vCards, and WhatsApp links — processed 100% locally with zero accounts and zero servers.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#features">
+              <span data-i18n-lang="tr">Özellikleri İncele</span>
+              <span data-i18n-lang="en">Explore Studio</span>
+            </a>
+            <a class="btn btn-secondary" href="privacy.html">
+              <span data-i18n-lang="tr">Gizlilik &amp; KVKK</span>
+              <span data-i18n-lang="en">Privacy &amp; KVKK</span>
+            </a>
+          </div>
+
+          <div class="hero-meta">
+            <span>SWIFTUI NATIVE</span>
+            <span>·</span>
+            <span>4K PNG + VECTOR SVG</span>
+            <span>·</span>
+            <span>ZERO BACKEND</span>
+          </div>
+        </div>
+
+        <div class="showcase-card" aria-label="Interactive QR Architecture Preview">
+          <div class="showcase-tabs" role="tablist">
+            <button class="showcase-tab active" type="button" data-qr-mode="wifi">Wi-Fi</button>
+            <button class="showcase-tab" type="button" data-qr-mode="iban">IBAN</button>
+            <button class="showcase-tab" type="button" data-qr-mode="vcard">vCard</button>
+            <button class="showcase-tab" type="button" data-qr-mode="wa">WhatsApp</button>
+          </div>
+
+          <div class="qr-stage">
+            <div class="qr-frame">
+              <svg class="qr-svg" viewBox="0 0 210 210" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <!-- Finder Eyes -->
+                <rect x="10" y="10" width="54" height="54" rx="10" fill="none" stroke="#121215" stroke-width="8"/>
+                <rect x="25" y="25" width="24" height="24" rx="5" fill="#121215"/>
+                <rect x="146" y="10" width="54" height="54" rx="10" fill="none" stroke="#121215" stroke-width="8"/>
+                <rect x="161" y="25" width="24" height="24" rx="5" fill="#121215"/>
+                <rect x="10" y="146" width="54" height="54" rx="10" fill="none" stroke="#121215" stroke-width="8"/>
+                <rect x="25" y="161" width="24" height="24" rx="5" fill="#121215"/>
+                <!-- Architectural Data Modules -->
+                <g fill="#121215" id="qr-modules">
+                  <rect x="78" y="12" width="10" height="10" rx="3"/>
+                  <rect x="94" y="12" width="10" height="26" rx="3"/>
+                  <rect x="110" y="28" width="22" height="10" rx="3"/>
+                  <rect x="78" y="44" width="26" height="10" rx="3"/>
+                  <rect x="122" y="12" width="10" height="10" rx="3"/>
+                  <rect x="12" y="78" width="26" height="10" rx="3"/>
+                  <rect x="46" y="78" width="10" height="26" rx="3"/>
+                  <rect x="12" y="94" width="10" height="26" rx="3"/>
+                  <rect x="28" y="110" width="28" height="10" rx="3"/>
+                  <rect x="150" y="78" width="26" height="10" rx="3"/>
+                  <rect x="184" y="78" width="14" height="26" rx="3"/>
+                  <rect x="150" y="98" width="10" height="26" rx="3"/>
+                  <rect x="168" y="112" width="30" height="10" rx="3"/>
+                  <rect x="78" y="148" width="10" height="26" rx="3"/>
+                  <rect x="96" y="148" width="26" height="10" rx="3"/>
+                  <rect x="96" y="166" width="10" height="32" rx="3"/>
+                  <rect x="114" y="182" width="24" height="16" rx="3"/>
+                  <rect x="148" y="148" width="22" height="22" rx="5"/>
+                  <rect x="178" y="148" width="20" height="10" rx="3"/>
+                  <rect x="178" y="166" width="20" height="32" rx="3"/>
+                  <rect x="148" y="182" width="22" height="16" rx="3"/>
+                </g>
+                <!-- Protective Center Logo Plate -->
+                <rect x="77" y="77" width="56" height="56" rx="14" fill="#ffffff" stroke="#121215" stroke-width="2"/>
+                <text x="105" y="111" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="14" font-weight="700" fill="#121215" id="qr-center-glyph">WF</text>
+              </svg>
+              <span class="qr-cta-pill" id="qr-cta-label">WI-FI'YA BAĞLAN</span>
+            </div>
+
+            <div class="qr-payload-bar">
+              <span class="qr-payload-code" id="qr-payload-preview">WIFI:T:WPA;S:Kovraq_Studio_5G;P:••••••••;;</span>
+              <span class="qr-badge-ecc">ECC · H (30%)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker" data-i18n-lang="tr">MİMARİ YETENEKLER</div>
+          <div class="section-kicker" data-i18n-lang="en">STUDIO CAPABILITIES</div>
+          <h2 class="section-title" data-i18n-lang="tr">Günlük paylaşım ve baskı kalitesi için tasarlandı.</h2>
+          <h2 class="section-title" data-i18n-lang="en">Built for crisp print output and everyday utility.</h2>
+        </div>
+      </div>
+
+      <div class="bento-grid">
+        <article class="bento-card span-7">
+          <div>
+            <span class="bento-tag">01 · SMART PAYLOADS</span>
+            <h3 data-i18n-lang="tr">Wi-Fi, IBAN, Kartvizit &amp; WhatsApp</h3>
+            <h3 data-i18n-lang="en">Wi-Fi, IBAN, vCard &amp; WhatsApp</h3>
+            <p data-i18n-lang="tr">
+              Kafeler için tek taramalık Wi-Fi girişi, ISO 13616 Mod-97 doğrulamalı TR &amp; SEPA IBAN kodları, eksiksiz vCard 3.0 rehber kartları ve hazır mesajlı WhatsApp bağlantıları.
+            </p>
+            <p data-i18n-lang="en">
+              One-scan WPA/WPA2 Wi-Fi onboarding, Mod-97 checksum verified TR &amp; EPC SEPA IBAN transfers, full vCard 3.0 contact cards, and pre-filled WhatsApp chats.
+            </p>
+          </div>
+          <div class="spec-row">
+            <span class="spec-chip">WIFI:T:WPA</span>
+            <span class="spec-chip">IBAN MOD-97</span>
+            <span class="spec-chip">VCARD 3.0</span>
+            <span class="spec-chip">WA.ME</span>
+            <span class="spec-chip">URL / MAIL</span>
+          </div>
+        </article>
+
+        <article class="bento-card span-5">
+          <div>
+            <span class="bento-tag">02 · ZERO SERVER</span>
+            <h3 data-i18n-lang="tr">%100 Cihaz İçi Gizlilik</h3>
+            <h3 data-i18n-lang="en">100% Serverless Privacy</h3>
+            <p data-i18n-lang="tr">
+              Wi-Fi parolalarınız, IBAN numaralarınız ve kartvizit kayıtlarınız hiçbir bulut veritabanına gönderilmez. Yerel Arşiv (Vault) yalnızca telefonunuzda tutulur ve tek dokunuşla silinebilir.
+            </p>
+            <p data-i18n-lang="en">
+              Passwords, bank accounts, and personal contacts never touch external servers. Your local Vault lives strictly on-device with one-tap JSON backup and instant erasure.
+            </p>
+          </div>
+          <div class="spec-row">
+            <span class="spec-chip">KVKK 6698</span>
+            <span class="spec-chip">APPLE ATT</span>
+            <span class="spec-chip">NPA READY</span>
+          </div>
+        </article>
+
+        <article class="bento-card span-4">
+          <div>
+            <span class="bento-tag">03 · VECTOR SVG</span>
+            <h3 data-i18n-lang="tr">Gerçek Matematiksel SVG</h3>
+            <h3 data-i18n-lang="en">True Mathematical SVG</h3>
+            <p data-i18n-lang="tr">
+              Piksellenme olmadan tabela, broşür ve kartvizit baskısına doğrudan hazır temiz SVG ve 4K (4096px) PNG dışa aktarım.
+            </p>
+            <p data-i18n-lang="en">
+              Infinite-resolution SVG paths alongside crisp 4K (4096px) PNG exports — ready for signage, menus, and print shops.
+            </p>
+          </div>
+        </article>
+
+        <article class="bento-card span-4">
+          <div>
+            <span class="bento-tag">04 · TYPOGRAPHIC FRAMES</span>
+            <h3 data-i18n-lang="tr">Modül, Göz, Logo &amp; Çerçeve</h3>
+            <h3 data-i18n-lang="en">Modules, Eyes, Logos &amp; Frames</h3>
+            <p data-i18n-lang="tr">
+              Özel modül şekilleri, köşe göz stilleri, otomatik kontrast denetimi ve merkez logo eklendiğinde otomatik H (%30) hata düzeltme.
+            </p>
+            <p data-i18n-lang="en">
+              Refined dot geometries, custom finder eyes, live readability contrast checks, and automatic H (30%) error correction when a logo is active.
+            </p>
+          </div>
+        </article>
+
+        <article class="bento-card span-4">
+          <div>
+            <span class="bento-tag">05 · TRANSPARENT MODEL</span>
+            <h3 data-i18n-lang="tr">Aboneliksiz &amp; Şeffaf</h3>
+            <h3 data-i18n-lang="en">Zero Subscriptions</h3>
+            <p data-i18n-lang="tr">
+              Tüm 4K PNG, SVG ve logo özellikleri ücretsizdir. Uygulama yalnızca sınırlı Google AdMob reklamlarıyla desteklenir; izleme tercihiniz tamamen sizdedir.
+            </p>
+            <p data-i18n-lang="en">
+              No paywalls or subscriptions on vector exports. Sustained by restrained Google AdMob slots with full Apple ATT and non-personalized ad control.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Kovraq</strong> ·
+        <span data-i18n-lang="tr">Sunucusuz Akıllı QR Stüdyosu (iOS)</span>
+        <span data-i18n-lang="en">Serverless Smart QR Studio for iOS</span>
+      </div>
+      <div class="footer-links">
+        <a href="kvkk.html">KVKK</a>
+        <a href="privacy.html">
+          <span data-i18n-lang="tr">Gizlilik Politikası</span>
+          <span data-i18n-lang="en">Privacy Policy</span>
+        </a>
+        <a href="terms.html">
+          <span data-i18n-lang="tr">Kullanım Koşulları</span>
+          <span data-i18n-lang="en">Terms of Use</span>
+        </a>
+        <a href="support.html">
+          <span data-i18n-lang="tr">Destek</span>
+          <span data-i18n-lang="en">Support</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const modes = {
+        wifi: {
+          glyph: "WF",
+          cta: { tr: "WI-FI'YA BAĞLAN", en: "JOIN WI-FI" },
+          payload: "WIFI:T:WPA;S:Kovraq_Studio_5G;P:••••••••;;"
+        },
+        iban: {
+          glyph: "₺",
+          cta: { tr: "IBAN / ÖDEME", en: "IBAN / TRANSFER" },
+          payload: "TR33 0006 1005 1978 6457 8413 26 · MOD-97 OK"
+        },
+        vcard: {
+          glyph: "VC",
+          cta: { tr: "REHBERE EKLE", en: "SAVE CONTACT" },
+          payload: "BEGIN:VCARD · FN:Kovraq Studio · TEL:+90..."
+        },
+        wa: {
+          glyph: "WA",
+          cta: { tr: "WHATSAPP'TAN YAZ", en: "CHAT ON WHATSAPP" },
+          payload: "https://wa.me/905551234567?text=Merhaba..."
+        }
+      };
+
+      let currentLang = localStorage.getItem("kovraq_lang") || ((navigator.language || "tr").toLowerCase().startsWith("tr") ? "tr" : "en");
+      let currentMode = "wifi";
+
+      function renderQRPreview() {
+        const m = modes[currentMode];
+        const glyphEl = document.getElementById("qr-center-glyph");
+        const ctaEl = document.getElementById("qr-cta-label");
+        const payloadEl = document.getElementById("qr-payload-preview");
+        if (glyphEl) glyphEl.textContent = m.glyph;
+        if (ctaEl) ctaEl.textContent = m.cta[currentLang];
+        if (payloadEl) payloadEl.textContent = m.payload;
+      }
+
+      function applyLang(lang) {
+        currentLang = lang === "en" ? "en" : "tr";
+        document.documentElement.setAttribute("data-lang", currentLang);
+        document.documentElement.setAttribute("lang", currentLang);
+        localStorage.setItem("kovraq_lang", currentLang);
+        document.querySelectorAll("[data-set-lang]").forEach((btn) => {
+          btn.classList.toggle("active", btn.getAttribute("data-set-lang") === currentLang);
+        });
+        renderQRPreview();
+      }
+
+      document.querySelectorAll("[data-set-lang]").forEach((btn) => {
+        btn.addEventListener("click", () => applyLang(btn.getAttribute("data-set-lang")));
+      });
+
+      document.querySelectorAll("[data-qr-mode]").forEach((tab) => {
+        tab.addEventListener("click", () => {
+          currentMode = tab.getAttribute("data-qr-mode");
+          document.querySelectorAll("[data-qr-mode]").forEach((t) => t.classList.toggle("active", t === tab));
+          renderQRPreview();
+        });
+      });
+
+      applyLang(currentLang);
+    })();
+  </script>
+</body>
+</html>
