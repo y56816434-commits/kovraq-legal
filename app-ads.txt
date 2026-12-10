@@ -3,7 +3,7 @@
 # SETUP INSTRUCTIONS BEFORE APP STORE RELEASE:
 # 1. Sign in to https://apps.admob.com and copy your Publisher ID (format: pub-0000000000000000).
 # 2. Uncomment the line below and replace pub-0000000000000000 with your real Publisher ID.
-# 3. Set your App Store Connect "Marketing URL" to https://tekinyasin827-gif.github.io/kovraq-legal/
+# 3. Set your App Store Connect "Marketing URL" to https://y56816434-commits.github.io/kovraq-legal/
 #    (or attach a custom root domain pointing to GitHub Pages, as AdMob crawls <root-domain>/app-ads.txt).
 # 4. Push to main so GitHub Pages publishes this file automatically.
 #
